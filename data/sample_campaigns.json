@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "input_text": "Review this campaign: spend RM100, leads 5, clicks 80, impressions 4000."
+  },
+  {
+    "id": "high_risk",
+    "input_text": "Review this campaign: spend RM250, leads 0, clicks 120, impressions 10000."
+  }
+]
