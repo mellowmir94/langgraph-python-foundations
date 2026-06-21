@@ -58,6 +58,15 @@ python -m ruff check .
 python -m pytest
 ```
 
+## Optional LangSmith
+
+```bash
+python -m langgraph_foundations.sync_langsmith_dataset
+python -m langgraph_foundations.run_langsmith_experiment
+```
+
+See [LangSmith Integration](docs/langsmith-integration.md).
+
 ## Why This Matters
 
 LangGraph is useful when an AI system needs explicit workflow control:
@@ -68,5 +77,6 @@ LangGraph is useful when an AI system needs explicit workflow control:
 - resumable execution
 - long-term memory
 - deployment-ready graph boundaries
+- LangSmith tracing and evaluation
 
 This project keeps the implementation simple while showing the engineering concepts clearly.

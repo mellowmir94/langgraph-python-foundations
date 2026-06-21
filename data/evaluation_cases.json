@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "baseline_recommendation",
+    "input_text": "Review this campaign: spend RM100, leads 5, clicks 80, impressions 4000.",
+    "expected_route": "recommendation",
+    "expected_human_review_required": false,
+    "expected_risk_level": "low"
+  },
+  {
+    "case_id": "zero_leads_human_review",
+    "input_text": "Review this campaign: spend RM250, leads 0, clicks 120, impressions 10000.",
+    "expected_route": "human_review",
+    "expected_human_review_required": true,
+    "expected_risk_level": "high"
+  },
+  {
+    "case_id": "low_ctr_optimization",
+    "input_text": "Review this campaign: spend RM300, leads 10, clicks 50, impressions 10000.",
+    "expected_route": "recommendation",
+    "expected_human_review_required": false,
+    "expected_risk_level": "medium"
+  }
+]
